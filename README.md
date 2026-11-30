@@ -5,7 +5,7 @@
 Sou estudante de Inteligencia Artificial & Machine Learning na Faculdade SenacDF, 
 
 ## Meu objetivo 
-meu objetivo é apenas demonstrar as atividades e habilidades utilizando Python, como ainda sou aprendiz, trate isto como apenas exemplos especulativos, como tambem demonstro projetos com a praticidade potencial hipotética com base referenciada.  
+meu objetivo é apenas demonstrar as atividades e habilidades utilizando Python, como ainda sou aprendiz, trate isto como apenas exemplos especulativos, como tambem demonstro projetos com a praticidade potencial hipotética com bases referenciadas na vida real.
 
 # minhas habilidades 
 
