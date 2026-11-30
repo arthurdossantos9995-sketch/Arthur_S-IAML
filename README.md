@@ -1,11 +1,16 @@
 # Arthur_S-IAML
 
-##Ola! meu nome é Arthur Dos santos
+## Olá! meu nome é Arthur Dos santos 
 
-Sou estudante de Inteligencia Artificial & Machine Learning na Faculdade SenacDf
+Sou estudante de Inteligencia Artificial & Machine Learning na Faculdade SenacDF, 
 
-##Meu objetivo 
+## Meu objetivo 
+meu objetivo é apenas demonstrar as atividades e habilidades utilizando Python, como ainda sou aprendiz, trate isto como apenas exemplos especulativos, como tambem demonstro projetos com a praticidade potencial hipotética com base referenciada.  
 
-#minhas habilidades 
+# minhas habilidades 
 
-#como falar comigo 
+Linguagens e Programação (Base Prática): Python (Lógica de programação, condicionais, laços, funções,Programação Orientada a Objetos e tratamento básico de exceções).
+Banco de Dados e Análise (Base Prática): SQL (consultas com SELECT, FROM, WHERE, GROUP BY, ORDER BY,tratamento de valores nulos e condições)
+Machine Learning (Nível Acadêmico/Inicial): Aprendizado supervisionado (Regressão, Classificação, Random Forest) enão supervisionado (K-Means).
+
+
